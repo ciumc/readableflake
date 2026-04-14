@@ -1,0 +1,6 @@
+/docs/
+.idea
+go.work
+coverage.html
+coverage.out
+*_cover.out
